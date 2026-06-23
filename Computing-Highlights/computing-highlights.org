@@ -170,10 +170,10 @@ Key Insights
   early electronic computers were written in the low-level binary
   language built in to their wiring.  Writing such programs was
   extremely tedious, so organizations paid high-status computing
-  profesionals called "Programmers" to computer programs in ad hoc
-  [[https://en.wikipedia.org/wiki/Pseudocode][Pseudocode Notations]], mixtures of English, mathematical notation,
-  diagrams or whatever they felt made clear what they wanted the
-  computer to do.  These "Programmers" would then give their
+  profesionals called "Programmers" to computer specify programs in ad
+  hoc [[https://en.wikipedia.org/wiki/Pseudocode][Pseudocode Notations]], mixtures of English, mathematical
+  notation, diagrams or whatever they felt made clear what they wanted
+  the computer to do.  These "Programmers" would then give their
   pseudocode descriptions of what they wanted to lower-status and
   lower-paid "Coders" to turn into binary programs.  Some of these
   "coders" invented [[https://en.wikipedia.org/wiki/Assembly_language][Symbolic Assembly Languages]] and programs called
@@ -457,7 +457,7 @@ Why create this when
 
 Ah yes, but
 - The conventional material buries the important with the mundane.
-- Much of that pile is biased and full of deceptive errors and omissions!will !
+- Much of that pile is biased and full of deceptive errors and omissions!
 - We want to highlight what we see as important!
 - We will endeavour to make our biases and omissions explicit!
 
