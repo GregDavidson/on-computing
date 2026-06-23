@@ -297,7 +297,7 @@ When a task needs AI
     - Just ExKAI - preferred
     - Hybrid-AI - the next best
         - the ExKAI parts check the ImKAI parts
-        - (Reference Generate & Test; Heuristic Search?)
+        - [Need Reference to Generate & Test & Heuristic Search]
     - Pure ImKAI
         - Carefully evaluate if this is appropriate!
         - ImKAI is usually untrustworthy by itself!
@@ -323,3 +323,18 @@ increases, their labor should increase in value and be increasingly
 well compensated.  Wise employers will want to hold onto their
 employees and seize new opportunities for the scope of their
 enterprises.
+
+** Meta
+
+*** References
+
+- [[https://bdtechtalks.com/2020/03/04/gary-marcus-hybrid-ai/][The Case For Hybrid Artificial Intelligence; Tech Talk]]
+
+A strong analogy can be made between
+- ImKAI as Kahneman's System 1
+- ExKAI as Kahneman's System 2
+in [[https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow][Thinking, Fast and Slow by Daniel Kahneman]] which is about the architecture of Human Intelligence.
+- Without using both systems Human Reasoning is less powerful and
+  reliable.
+
+More good references please!
