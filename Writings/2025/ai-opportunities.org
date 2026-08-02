@@ -338,3 +338,11 @@ in [[https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow][Thinking, Fast and S
   reliable.
 
 More good references please!
+
+** Additional Topics
+
+Proof of program correctness!
+
+Rewrites in other languages!
+
+Cleaning up paradigms!
