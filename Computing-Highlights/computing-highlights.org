@@ -98,7 +98,7 @@ Key Insights
 
 ** The Lambda Calculus
 
-- 1936 :: The mathematician [[https://en.wikipedia.org/wiki/Alonzo_Church][Alonzo Church]] invents the [[https://en.wikipedia.org/wiki/Lambda_calculus][The Lambda
+- 1936 :: The mathematician [[https://en.wikipedia.org/wiki/Alonzo_Church][Alonzo Church]] invents the [[https://en.wikipedia.org/wiki/Lambda_calculus][Lambda
   Calculus]] to describe the general idea of *Procedures: Sequences of
   operations which transform inputs into desired outputs.* A procedure
   is like a recipe, but working with abstract mathematical objects.
