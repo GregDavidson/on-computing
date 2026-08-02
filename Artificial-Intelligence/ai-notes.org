@@ -1,0 +1,27 @@
+* Notes on AI
+
+** AI Without Human Understanding
+
+- On the 1st Hand :: Human designers create things which, despite
+  often being complex, are reasonably possible for other human
+  designers to understand.
+- On the 2nd Hand :: LLMs and other AI systems can often create things
+  which seem to satisfy requirements but are difficult to practically
+  impossible for human beings to understand.
+- On the 3rd Hand :: Maybe there's a way for human designers to use AI
+  to create systems which are even more human understandable than
+  typical human-designed artifacts.
+
+Key questions
+- What principles, including architectural and design patterns,
+  allow sophisticated systems to be undertstandable to human beings?
+- What allows a system or system component to be a sufficiently good
+  black-box that it can be understood without needing to understand
+  "how" it works.
+  - Especially where understanding it as a black-box would be a better
+    way to understand it than understanding the "how".
+
+** Links
+
+- [[https://rewardhacking.org/][Is don't do what you want. This is bad]]
+  - [[https://news.ycombinator.com/item?id=49042354][Hacker News Discussion]]
