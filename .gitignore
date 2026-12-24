@@ -1,6 +1,7 @@
 *.o
 *~
 #*#
+*.foo
 foo.*
 foo-*
 Limbo/
