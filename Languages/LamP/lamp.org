@@ -1,0 +1,135 @@
+* LamP - a Modern, Lisp-like, Lambda-based Programming Language
+
+- -- EARLY DRAFT! -- Still just "Thinking About It"
+
+Many computer language designers have been inspired by the
+extraordinary power and expressiveness of the original Lisp language.
+That inspiration has led to the creation of a huge family of Lisps and
+Lisp-like languages.
+
+All of this exploration has only opened up deeper understandings and
+new possibilities!
+
+In this document we're going to assume you have some exposure to Lisp,
+and you understand why Scheme is special!
+
+** What does LamP look like?
+
+#+begin_src scheme
+  ()
+#+end_src
+
+** Elements of LamP
+
+*** Possible Syntactic Abbreviations
+
+These are all under consideration!
+
+
+
+**** Threading style
+- X => Y :: (Y X)
+
+**** Commas
+
+- commas within forms (parenthesized expressions)
+  - (foo a b c, d e, f g h i,) :: (foo (a b c) (d e) (f g h i))
+  - (foo a b c, d e, f,  g h i) :: (foo (a b c) (d e) (f) g h i)
+
+- commons within sequences (not forms)
+  - [foo a b c, d e, f g h i,] :: [[foo a b c] [d e] [f g h i]]
+  - [foo a b c, d e, f,  g h i] :: [[foo a b c] [d e] [f] g h i]
+  
+Commas inside of forms abbreviate sub-forms
+- (?? (=0? x), 'zero), (>)
+
+*** Special Forms
+
+**** Lambda Expressions
+
+- (\ parameter-spec ... : body)
+  - body :: {:: type}? body-expression
+  - parameter-spec :: ( {type|*} {key:|param} {value}? )
+  - * as type :: type inference
+  - key: :: creates keyword argument and parameter (w/o :)
+  - param :: creates positional argument - minimize those!
+
+**** Other Binding Forms
+
+All binding forms are really Lambdas!
+
+We have no define statements!
+
+We have let forms.
+
+We have a syntactic abbreviation for closing at the end of the current syntactic scope.
+
+** Lisp from a LamP viewpoint
+
+Lisp was based on two fundamental ideas
+- Functions are first-class values
+  - Inspired by the Lambda Calculus invented by Alonzo Church
+- A single highly-flexible sequence type
+  - The original LISP used singly-linked lists
+  - Modern Lisps use an Abstract Sequence Type
+    - Implemented by Lists, Vectors and other specific Concrete Types
+
+** LamP Inspirations
+
+*** LISP circa 1958-1960
+
+The first General-Purpose computer programming language.
+- Lisp was the first language with excellent support for
+  - Symbolic Computing :: e.g. [[https://en.wikipedia.org/wiki/Knowledge_representation_and_reasoning][Knowledge representation and reasoning (Wikipedia)]]
+  - Numerical Computing
+  - Record-Oriented Computing
+  - and more!
+This is because Lisp was significantly inspired by
+- the [[https://en.wikipedia.org/wiki/Lambda_calculus][Lambda Calculus]]
+a fully complete mathematical system of computing developed by Alonzo Church in 1936!
+
+*** Modern Lisps, especially Scheme (1978)
+
+The Scheme Programming Language
+- Closer to the Lambda Calculus
+  - Variables are lexically scoped
+  - Functions are truly first-class values
+    - in general they are Lexical Closures
+- Functions are the only needed control construct
+  - Function calls become cheap
+    - Especially with [[https://en.wikipedia.org/wiki/Tail_call][Tail Call]] optimization
+  - Especially if [[https://en.wikipedia.org/wiki/Delimited_continuation][Continuations]] can be captured as functions
+
+*** Near-Lisps
+
+There are a number of languages which have been inspired by Lisp
+and/or the Lambda Calculus yet which deviate enough from traditional
+Lisps that many people in the Lisp 
+
+Scheme has some historical baggage from earlier Lisps
+- Lisp 
+    
+  - Iteration constructs were optional surface syntax
+- Made 
+, which is now the leader of a Family
+of Scheme-Inspired Lisps
+
+Some Lisp programmers don't consider a language to be a "True Lisp" if
+it doesn't hold Lists (the ancient singly-linked data structure) as
+central.
+
+*** Other Influential Languages
+
+- [[https://en.wikipedia.org/wiki/PAL_(programming_language)][PAL]]
+- [[https://en.wikipedia.org/wiki/ISWIM][ISWIM]]
+- SASL
+- Mirada
+- ML
+- Haskell
+- Clean
+- Lucid
+
+- Prolog
+- Smalltalk-80
+- StrongTalk
+
