@@ -4,13 +4,108 @@ We're wanting quotes which express elements of computing wisdom clearly and conc
 
 ** Quotes by Edsger Dijkstra
 
-[[https://www.azquotes.com/author/3969-Edsger_Dijkstra][Edsger Dijkstra Quotes on AZ Quotes Website]]
+“Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better.”
+― Edsger Wybe Dijkstra
+- tags :: complexity, elegance, simple, simplicity, virtue
+
+“The question of whether a computer can think is no more interesting than the question of whether a submarine can swim.”
+― Edsger W. Dijkstra
+- tags :: ai, artificial-intelligence, computer-science, simile
+
+“Raise your quality standards as high as you can live with, avoid wasting your time on routine problems, and always try to work as closely as possible at the boundary of your abilities. Do this, because it is the only way of discovering how that boundary should be moved forward.”
+― Edsger W. Dijkstra
+- tags :: abilities, quality, standards
+
+“Computer Science is no more about computers than astronomy is about telescopes”
+― Edsger Wybe Dijkstra
+- tags :: analogy, computers
+
+“Simplicity is prerequisite for reliability.”
+― Edsger W. Dijkstra
+- tags :: programming, reliability, simplicity
+
+“I mean, if 10 years from now, when you are doing something quick and dirty, you suddenly visualize that I am looking over your shoulders and say to yourself "Dijkstra would not have liked this", well, that would be enough immortality for me.”
+― Edsger W. Dijkstra
+
+“If debugging is the process of removing software bugs, then programming must be the process of putting them in.”
+― Edsger W. Dijkstra
+
+“The use of COBOL cripples the mind; its teaching should, therefore, be regarded as a criminal offense.”
+― Edsger W. Dijkstra
+- tags :: programming-languages
+
+“Besides a mathematical inclination, an exceptionally good mastery of one's native tongue is the most vital asset of a competent programmer.”
+― Edsger W. Dijkstra
+
+“Progress is possible only if we train ourselves to think about programs without thinking of them as pieces of executable code. ”
+― Edsger W. Dijkstra
+tags: programming
+
+“The purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.”
+― Edsger W. Dijkstra
+tags: programming
+
+“It is not only the violin that shapes the violinist, we are all shaped by the tools we train ourselves to use, and in this respect programming languages have a devious influence: they shape our thinking habits.”
+― Edsger W. Dijkstra
+tags: programming
+
+“It is practically impossible to teach good programming to students that have had a prior exposure to BASIC: as potential programmers they are mentally mutilated beyond hope of regeneration.”
+― Edsger Dijkstra
+- tags :: programming-languages
+
+“Your obligation is that of active participation. You should not act as knowledge-absorbing sponges, but as whetstones on which we can all sharpen our wits”
+― Edsger W. Dijkstra
+
+“The computing scientist’s main challenge is not to get confused by the complexities of his own making.”
+― Edsger W. Dijkstra
+- tags :: complexity, computer-science
+
+“Let me try to explain to you, what to my taste is characteristic for all intelligent thinking. It is, that one is willing to study in depth an aspect of one's subject matter in isolation for the sake of its own consistency, all the time knowing that one is occupying oneself only with one of the aspects. We know that a program must be correct and we can study it from that viewpoint only; we also know that it should be efficient and we can study its efficiency on another day, so to speak. In another mood we may ask ourselves whether, and if so: why, the program is desirable. But nothing is gained—on the contrary!—by tackling these various aspects simultaneously. It is what I sometimes have called "the separation of concerns", which, even if not perfectly possible, is yet the only available technique for effective ordering of one's thoughts, that I know of. This is what I mean by "focusing one's attention upon some aspect": it does not mean ignoring the other aspects, it is just doing justice to the fact that from this aspect's point of view, the other is irrelevant. It is being one- and multiple-track minded simultaneously.”
+― Edsger W. Dijkstra, Selected Writings on Computing: A personal Perspective
+- tags :: scientific-thought, separation-of-concerns, software-design
+
+“Thank goodness we don't have only serious problems, but ridiculous ones as well.”
+― Edsger W. Dijkstra
+
+“Programming, when stripped of all its circumstantial irrelevancies, boils down to no more and no less than very effective thinking so as to avoid unmastered complexity, to very vigorous separation of your many different concerns.”
+― Edsger W. Dijkstra
+- tags :: complexity, effective-thinking, programming
+
+“Computer science is not about machines, in
+the same way that astronomy is not about
+telescopes. There is an essential unity of
+mathematics and computer science.”
+― Edsger W. Dijkstra
+
+“Lisp has jokingly been called “the most intelligent way to misuse a computer”. I think that description is a great compliment because it transmits the full flavor of liberation: it has assisted a number of our most gifted fellow humans in thinking previously impossible thoughts.”
+― Edsger W. Dijkstra
+- tags :: lisp, programming, thinking
+
+“John von Neumann draws attention to what seemed to him a contrast. He remarked that for simple mechanisms, it is often easier to describe how they work than what they do, while for more complicated mechanisms, it is usually the other way around.”
+― Edsger W. Dijkstra
+- tags :: complexity, john-von-neumann, math, mathematics
+
+“I think it wise, and only honest, to warn you that my goal is immodest. It is not my purpose to "transfer knowledge" to you that, subsequently, you can forget again. My purpose is no less than to effectuate in each of you a noticeable, irreversable change. I want you to see and absorb calculational arguments so effective that you will never be able to forget that exposure.”
+― Edsger W. Dijkstra
+
+“In a society in which the educational system is used as an instrument for the establishment of a homogenized culture, in which the cream is prevented from rising to the top, the education of competent programmers could be politically impalatable.”
+― Edsger W. Dijkstra, EWD 340: The Humble Programmer
+
+“Program testing can be a very effective way to show the presence of bugs, but it is hopelessly inadequate for showing their absence.”
+― Edsger W. Dijkstra, The Humble Programmer
+tags: programming
+
+** More Quotes by Edsger Dijkstra
+[[https://www.azquotes.com/author/3969-Edsger_Dijkstra][
+Edsger Dijkstra Quotes on AZ Quotes Website]]
 
 [[https://en.wikiquote.org/wiki/Edsger_W._Dijkstra][Edsger Dijkstra WikiQuotes]]
 
 [[https://duckduckgo.com/?t=lm&q=edsger+dikstra++quotes][DuckDuckGo search for Edsger Dijkstra quotes]]
 
 ** Quotes by Alan Perlis
+
+A language that doesn’t affect the way you think about programming is not worth knowing. --Alan Perlis, 1982
 
 [[https://www.cs.yale.edu/homes/perlis-alan/quotes.html][Epigrams In Programming by Alan Perlis]]
 
